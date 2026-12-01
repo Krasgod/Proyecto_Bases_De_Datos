@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Olist dataset
+data/original/*.csv
+
+# PostgreSQL backups
+*.dump
+*.backup
+
+
